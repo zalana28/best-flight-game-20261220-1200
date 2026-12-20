@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover-chase-ring.jpg", "query": "?shot=cover&seed=20261220" },
+  { "name": "2-cockpit-town.jpg", "query": "?shot=cockpit&seed=20261220" },
+  { "name": "3-canyon-vista.jpg", "query": "?shot=vista&seed=20261220" },
+  { "name": "4-landing-lane.jpg", "query": "?shot=finish&seed=20261220" }
+]
